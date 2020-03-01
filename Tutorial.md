@@ -21,7 +21,7 @@ Steps
 
 When you first boot up the program, you will be prompted with a rather large screen.  The first thing you want to do is add the game file, you're looking for a "Add Texture" button:
 
-[[/images/tutorial/add_texture_location.JPG|Add Texture Button]
+[[images/tutorial/add_texture_location.JPG|Add Texture Button]
 
 Since the file was directly ripped from the "game", it has a hash as the filename.  We can take advantage of this by checking the "Get hash from filename" checkbox.  Doing so should give you something like this:
 
