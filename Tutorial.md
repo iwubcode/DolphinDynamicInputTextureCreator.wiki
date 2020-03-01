@@ -2,7 +2,7 @@ This is a tutorial meant to help teach you how to use the tool created in buildi
 
 The steps below will likely be complicated at first.  But after using the program a few times, you should be able to create a pack in a minute or two!
 
-Introduction
+## Introduction
 
 In this tutorial, we will go about creating a pack for a fake game.  Assume that this image is being used in the game and was dumped from Dolphin using the texture dumping feature:
 
@@ -17,7 +17,7 @@ The "A" and "B" are Wiimote buttons and we want users to be able to replace eith
 
 (we are assuming they are using a Windows machine)
 
-Steps
+## Steps
 
 When you first boot up the program, you will be prompted with a rather large screen.  The first thing you want to do is add the game file, you're looking for a "Add Texture" button:
 
