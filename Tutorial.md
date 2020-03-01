@@ -71,6 +71,8 @@ Now we need to do the same with the "B" button.
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_create_all_regions.JPG" alt="Creating a region around the 'B' button" />
 
+If you mess up, don't worry.  You can click on one of the boxes you laid out to modify the bounds of the region.  If you really don't want it, you can right-click on it and choose "Remove" to delete it.
+
 At this point, you've given all the information to map the emulated keys to the texture.  All you need to do now is give information about the replacement textures.
 
 At the top menu, choose **Edit** > **Host Devices...**
