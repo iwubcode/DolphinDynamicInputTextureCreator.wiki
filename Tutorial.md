@@ -1,4 +1,4 @@
-This is a tutorial meant to help teach you how to use the tool created in building [Dynamic Input Texture](https://github.com/iwubcode/dolphin/blob/dynamic_input_textures/docs/DynamicInputTextures.md) packages for Dolphin Emulator.  (Do note: this feature is still under review and not yet publicly available).
+This is a tutorial meant to help teach you how to use the tool to create a [Dynamic Input Texture](https://github.com/iwubcode/dolphin/blob/dynamic_input_textures/docs/DynamicInputTextures.md) package for Dolphin Emulator.  (Do note: this feature is still under review and not yet publicly available).
 
 The steps below will likely be complicated at first.  But after using the program a few times, you should be able to create a pack in a minute or two!
 
