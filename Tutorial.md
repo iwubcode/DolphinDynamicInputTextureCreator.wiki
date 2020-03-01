@@ -105,6 +105,6 @@ With that you are finished!!!!  Well almost :)
 
 Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Save to Location...** to save all the files in a format Dolphin can read.
 
-If you wanted to test your work, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
+When doing this for a real game, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
 
 Happy creating!
