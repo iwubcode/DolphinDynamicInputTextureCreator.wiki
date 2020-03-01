@@ -89,7 +89,7 @@ Now all that is left is to map the other buttons in the same way.  I ended up wi
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/all_host_keys.JPG" alt="All host buttons mapped" />
 
-With that you are finished!!!!  Will almost :)
+With that you are finished!!!!  Well almost :)
 
 Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Save to Location...** to save all the files.
 
