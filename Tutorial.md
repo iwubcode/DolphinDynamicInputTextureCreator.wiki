@@ -19,6 +19,8 @@ The "A" and "B" are Wiimote buttons and we want users to be able to replace eith
 
 ## Steps
 
+### Add Textures
+
 When you first boot up the program, you will be prompted with a rather large screen.  The first thing you want to do is add the game file, you're looking for a "Add Texture" button:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/add_texture_location.JPG" alt="The 'Add Texture' button location" />
@@ -28,6 +30,8 @@ Since the file was directly ripped from the "game", it has a hash as the filenam
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_added.JPG" alt="What the menu looks like with the added texture" />
 
 You can double click on the image to "view" it.  (Also, while it isn't used in this tutorial, middle scrolling will zoom and middle clicking will pan;  there's a button in the bottom right with the zoom percentage that can be clicked to reset it)
+
+### Adding Emulated Controls
 
 Now we need to do the first mapping.  The first thing to do is to look at the image and find out what buttons are being used.  In our example image, let us assume they are Wiimote buttons for player 1.
 
@@ -59,6 +63,8 @@ Let's pick ``Buttons/A`` for this first mapping.  Now we also need to map the Wi
 
 With the keys added.  You can close the window.
 
+### Defining Regions in the Texture
+
 If you're paying close attention, you might notice the bars above the image have changed:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/emulated_host_key_brush.JPG" alt="Were those always like that?" />
@@ -74,6 +80,8 @@ Now we need to do the same with the "B" button.
 If you mess up, don't worry.  You can click on one of the boxes you laid out to modify the bounds of the region.  If you really don't want it, you can right-click on it and choose "Remove" to delete it.
 
 At this point, you've given all the information to map the emulated keys to the texture.  All you need to do now is give information about the replacement textures.
+
+### Adding the Replacement Textures
 
 At the top menu, choose **Edit** > **Host Devices...**
 
@@ -91,9 +99,11 @@ Now all that is left is to map the other buttons in the same way.  I ended up wi
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/all_host_keys.JPG" alt="All host buttons mapped" />
 
+### Generate content for Dolphin
+
 With that you are finished!!!!  Well almost :)
 
-Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Save to Location...** to save all the files.
+Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Save to Location...** to save all the files in a format Dolphin can read.
 
 If you wanted to test your work, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
 
