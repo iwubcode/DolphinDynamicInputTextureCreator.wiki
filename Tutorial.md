@@ -103,7 +103,7 @@ Now all that is left is to map the other buttons in the same way.  I ended up wi
 
 With that you are finished!!!!  Well almost :)
 
-Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Save to Location...** to save all the files in a format Dolphin can read.
+Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Export Dolphin Output to Location...** to save all the files in a format Dolphin can read.
 
 When doing this for a real game, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
 
