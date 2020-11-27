@@ -1,12 +1,16 @@
-This is a tutorial meant to help teach you how to use the tool to create a [Dynamic Input Texture](https://github.com/iwubcode/dolphin/blob/dynamic_input_textures/docs/DynamicInputTextures.md) package for Dolphin Emulator.  (Do note: this feature is still under review and not yet in the mainline releases.  Please see the [pull request](https://github.com/dolphin-emu/dolphin/pull/8318)).
+This is a tutorial meant to help teach you how to use the tool to create a [Dynamic Input Texture](https://github.com/dolphin-emu/dolphin/blob/master/docs/DynamicInputTextures.md) package for Dolphin Emulator.
 
 The steps below will likely be complicated at first.  But after using the program a few times, you should be able to create a pack in a minute or two!
 
 ## Introduction
 
-In this tutorial, we will go about creating a pack for a fake game.  Assume that this image is being used in the game and was dumped from Dolphin using the texture dumping feature:
+In this tutorial, we will go about creating a small dynamic input texture pack for the homebrew game [BoltThrower](http://wiibrew.org/wiki/BoltThrower).  The controller screen looks like this:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/blob/master/Design/Images/tex1_1024x1024_abcdef_1.png" alt="Sample Texture" width="400"/>
+<-- TODO -->
+
+The first step is to dump the textures using Dolphin.  Once we did so we see two textures:
+
+<-- TODO -->
 
 The "A" and "B" are Wiimote buttons and we want users to be able to replace either of those button prompts with any of these images on the keyboard:
 
@@ -25,7 +29,9 @@ When you first boot up the program, you will be prompted with a rather large scr
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/add_texture_location.JPG" alt="The 'Add Texture' button location" />
 
-Since the file was directly ripped from the "game", it has a hash as the filename.  We can take advantage of this by checking the "Get hash from filename" checkbox.  Doing so should give you something like this:
+Since the files were directly ripped from the game using Dolphin, they have a hash for their filename.  We can take advantage of this by checking the "Get hash from filename" checkbox.  If a hash isn't provided in the filename, you need to specify what hash will cause this texture to load in Dolphin.
+
+Adding both textures should give you something like this:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_added.JPG" alt="What the menu looks like with the added texture" />
 
