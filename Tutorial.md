@@ -97,7 +97,7 @@ Now we _could_ attempt to manually place the region.  However, for an image in a
 
 Then just click in the image once.  That will fill the entire image with a region, it should look like this:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/fully_filled_a_region.PNG alt="The 'A' button completely selected in a region" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/fully_filled_a_region.PNG" alt="The 'A' button completely selected in a region" />
 
 Now you need to follow the same process for the "B" button.
 
