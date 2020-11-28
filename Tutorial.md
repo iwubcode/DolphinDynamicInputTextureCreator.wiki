@@ -4,13 +4,13 @@ The steps below will likely be complicated at first.  But after using the progra
 
 ## Introduction
 
-In this tutorial, we will go about creating a small dynamic input texture pack for the homebrew game [BoltThrower](http://wiibrew.org/wiki/BoltThrower).  The controller screen looks like this:
+In this tutorial, we will go about creating a small dynamic input texture pack for the homebrew game [BoltThrower](http://wiibrew.org/wiki/BoltThrower).  The controller screen looks like this before any changes:
 
-<-- TODO -->
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/blob/master/Design/Images/bolt_thrower_controls_pre.png" alt="Bolt Runner Standard Images" />
 
 The first step is to dump the textures using Dolphin.  Once we did so we see two textures:
 
-<-- TODO -->
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/blob/master/Design/Images/dumped_textures.png" alt="Dumped Images from BoltRunner" />
 
 The "A" and "B" are Wiimote buttons and we want users to be able to replace either of those button prompts with any of these images on the keyboard:
 
