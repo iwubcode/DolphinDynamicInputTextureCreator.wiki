@@ -131,6 +131,8 @@ When doing this for a real game, you would save to ``<Dolphin folder>/Load/Dynam
 
 Since our game is a homebrewed game ran through the homebrew channel, it shares the same ID as the homebrew channel.  So we place the textures in ``<Dolphin folder>/Load/DynamicInputTextures/OHBCHB``.
 
+(make sure "Custom Textures" is turned on)
+
 Doing so allows us to load up the game in Dolphin and see our keys mapped:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/bolt_thrower_controls_replaced_a_b.png" alt="Replacing the 'A' and 'B' textures with our own!" width="600" />
