@@ -129,7 +129,7 @@ Close out of that window to return to the main window.  Now all you need to do i
 
 When doing this for a real game, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
 
-Since our game is a homebrewed game ran through the homebrew channel, it shares the same ID as it.  So we place the textures in ``<Dolphin folder>/Load/DynamicInputTextures/OHBCHB``.
+Since our game is a homebrewed game ran through the homebrew channel, it shares the same ID as the homebrew channel.  So we place the textures in ``<Dolphin folder>/Load/DynamicInputTextures/OHBCHB``.
 
 Doing so allows us to load up the game in Dolphin and see our keys mapped:
 
