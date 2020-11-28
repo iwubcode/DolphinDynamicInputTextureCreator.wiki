@@ -37,7 +37,7 @@ Adding both textures should give you something like this:
 
 ### Adding Emulated Controls
 
-Now we need to do the first mapping.  The first thing to do is to look at the image and find out what buttons are being used.  In our example image, let us assume they are Wiimote buttons for player 1.
+Now we need to map the emulated keys.  Normally, you'd find all the emulated buttons (Wiimote, Gamecube, Classic Controller, etc) that you want to replace.   However, in this case we've already determined we will have two buttons mapped: "A" and "B".
 
 At the top menu, choose **Edit** > **Emulated Devices...**
 
