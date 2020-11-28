@@ -6,11 +6,11 @@ The steps below will likely be complicated at first.  But after using the progra
 
 In this tutorial, we will go about creating a small dynamic input texture pack for the homebrew game [BoltThrower](http://wiibrew.org/wiki/BoltThrower).  The controller screen looks like this before any changes:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/blob/master/Design/Images/bolt_thrower_controls_pre.png" alt="Bolt Runner Standard Images" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/bolt_thrower_controls_pre.png" alt="Bolt Runner Standard Images" />
 
 The first step is to dump the textures using Dolphin.  Once we did so we see two textures:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/blob/master/Design/Images/dumped_textures.png" alt="Dumped Images from BoltRunner" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/dumped_textures.PNG" alt="Dumped Images from BoltRunner" />
 
 The "A" and "B" are Wiimote buttons and we want users to be able to replace either of those button prompts with any of these images on the keyboard:
 
@@ -33,9 +33,7 @@ Since the files were directly ripped from the game using Dolphin, they have a ha
 
 Adding both textures should give you something like this:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_added.JPG" alt="What the menu looks like with the added texture" />
-
-You can double click on the image to "view" it.  (Also, while it isn't used in this tutorial, middle scrolling will zoom and middle clicking will pan;  there's a button in the bottom right with the zoom percentage that can be clicked to reset it)
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/post_add.PNG" alt="With textures added" />
 
 ### Adding Emulated Controls
 
@@ -53,43 +51,61 @@ You will then be prompted to enter the emulation device name.  This is defined i
 
 Since the texture is targeting the player 1's Wiimote.  We choose **Wiimote1**.
 
-After defining your emulated device.  It is time to define the keys you wish to map.  The first step is to choose a color for a key.  There's a bar that looks like this:
+After defining your emulated device.  It is time to define the keys you wish to map.  Click on the ``Add Emulated Key`` button:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/emulated_key_choose_color.JPG" alt="This is the color drop down" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/add_emulated_key.PNG" alt="The emulated key add button" />
 
-Clicking it will bring a drop down of colors.  **Choose a color not found in your texture**.  Otherwise Dolphin may do some replacement where you don't expect it!
+Clicking it will add a new emulated key entry.  You want to choose the key ``Buttons/A`` for the first one to add a mapping to the Wiimote's "A" button:
 
-I chose the color orange.  Now we need to tell the program what key in Dolphin to map the color to.  Again, you can type or you can click the little arrow for some suggestions:
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/select_emulated_key.PNG" alt="Selecting the first emulated key" />
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/emulated_key_selection.JPG" alt="Initial color key added" />
+Do the same thing for the Wiimote's "B" button as well.  After you've done both you should see a screen similar to this:
 
-Let's pick ``Buttons/A`` for this first mapping.  Now we also need to map the Wiimote's "B" button as well.  Here is what mine looks like:
-
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/emulated_keys_final.JPG" alt="All emulated keys have been added" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/add_emulated_keys_final.PNG" alt="Adding both emulated keys" />
 
 With the keys added.  You can close the window.
 
 ### Defining Regions in the Texture
 
-If you're paying close attention, you might notice the bars above the image have changed:
+Now that we have our emulated keys added, we need to add regions to our Dolphin textures to define where the button replacement will be done.  We need to map each button in the image with an appropriate emulated key.
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/emulated_host_key_brush.JPG" alt="Were those always like that?" />
+With that in mind, if you're paying close attention, you might notice the bars above the right pane have changed.
 
-The two bars represent the currently selected emulation device / key "brush".  It allows you to create regions on the image to tell Dolphin where each emulated button maps.  Let's select the ``Buttons/A`` key and click and drag a region around the "A" button in the texture.  You should get something like this:
+The two bars represent the currently selected emulation device / key "brush".  It allows you to create regions on the image to tell Dolphin where each emulated button maps.  Let's select the ``Buttons/A`` key.  Since you already have "Wiimote1" chosen, select the "A" button in the second drop down:
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_create_first_region.JPG" alt="Creating a region around the 'A' button" />
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/select_brush_key.PNG" alt="How to select your brush" />
 
-Now we need to do the same with the "B" button.
+If you haven't already double click on the first "A" image in the left image window.  That should open the image up into the right pane.  This is the area where regions are defined for the images.  These regions are how Dolphin knows to do the replacement mapping.
 
-<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/texture_create_all_regions.JPG" alt="Creating a region around the 'B' button" />
+You can scroll on the "A" texture by moving your mouse wheel over the "A" image.  When doing so, you will notice the bottom right zoom status increase.  If you ever want to reset to the default zoom, hit "Reset":
 
-If you mess up, don't worry.  You can click on one of the boxes you laid out to modify the bounds of the region.  If you really don't want it, you can right-click on it and choose "Remove" to delete it.
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/zoom_window.PNG" alt="The zoom status area in t he bottom right" />
 
-At this point, you've given all the information to map the emulated keys to the texture.  All you need to do now is give information about the replacement textures.
+After zooming in to the "A" texture, go ahead and place a region manually by left clicking in the image and dragging your mouse around.  Notice a rectangle appears with an overlay of the device/key you have chosen:
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/a_region_1.PNG" alt="Your first region rectangle!" />
+
+Notice that you can click on this region to bring up little boxes.  These boxes allow you to resize the region or move it (center box).  Try playing around with the controls.
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/a_region_2.PNG" alt="Moving or resizing the region is rather simple using the little handles" />
+
+Remember what we are trying to do, we want to create a region over the entire "A" icon, so that our replacement image replaces that specific portion in game.
+
+Now we _could_ attempt to manually place the region.  However, for an image in a game like BoltThrower, the entire image is the "A" icon.  So there's no need to manually define the region.  Go ahead and right click on the region and choose "Delete" to remove your region.  Then notice at the top a "Fill Texture?" checkbox.  Click that:
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/fill_texture.PNG" alt="A helpful utility if dealing with a single image that is the region" />
+
+Then just click in the image once.  That will fill the entire image with a region, it should look like this:
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/fully_filled_a_region.PNG alt="The 'A' button completely selected in a region" />
+
+Now you need to follow the same process for the "B" button.
 
 ### Adding the Replacement Textures
 
-At the top menu, choose **Edit** > **Host Devices...**
+At this point, you have all the information you need to map emulated keys to a game's set of textures.  All you need to do now is add the replacement textures that will be used to replace the regions you've defined in game.  These might be images like an Xbox controller "A" icon or a mouse button icon, etc.
+
+To start, at the top menu, choose **Edit** > **Host Devices...**
 
 Doing so will present you with a very similar screen to the Emulated Devices menu.  Click "Add" and now you will need to add a Dolphin device.  This is something like ``XInput/0/Gamepad`` or ``DInput/0/Keyboard Mouse`` which can be seen in the Dolphin controller mapping window.
 
@@ -112,5 +128,19 @@ With that you are finished!!!!  Well almost :)
 Close out of that window to return to the main window.  Now all you need to do is choose **File** > **Export Dolphin Output to Location...** to save all the files in a format Dolphin can read.
 
 When doing this for a real game, you would save to ``<Dolphin folder>/Load/DynamicInputTextures/<game id>``.
+
+Since our game is a homebrewed game ran through the homebrew channel, it shares the same ID as it.  So we place the textures in ``<Dolphin folder>/Load/DynamicInputTextures/OHBCHB``.
+
+Doing so allows us to load up the game in Dolphin and see our keys mapped:
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/bolt_thrower_controls_replaced_a_b.png" alt="Replacing the 'A' and 'B' textures with our own!" width="600" />
+
+If you change the 'B' mapping to the 'C' key, you get:
+
+<img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/bolt_thrower_controls_replaced_a_c.png" alt="Dynamic replacement by the user!" width="600" />
+
+
+***
+
 
 Happy creating!
