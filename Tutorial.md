@@ -71,13 +71,13 @@ Now that we have our emulated keys added, we need to add regions to our Dolphin 
 
 With that in mind, if you're paying close attention, you might notice the bars above the right pane have changed.
 
-The two bars represent the currently selected emulation device / key "brush".  It allows you to create regions on the image to tell Dolphin where each emulated button maps.  Let's select the ``Buttons/A`` key.  Since you already have "Wiimote1" chosen, select the "A" button in the second drop down:
+The two bars represent the currently selected emulation device / key "brush".  It allows you to create regions on the image to tell Dolphin where each emulated button maps.  Since you already have "Wiimote1" chosen, select the ``Buttons/A`` value in the second drop down:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/select_brush_key.PNG" alt="How to select your brush" />
 
-If you haven't already double click on the first "A" image in the left image window.  That should open the image up into the right pane.  This is the area where regions are defined for the images.  These regions are how Dolphin knows to do the replacement mapping.
+If you haven't already double click on the first "A" image in the left texture selection pane.  That should open the image up into the right pane.  This is the area where regions are defined for the images.  These regions are how Dolphin knows to do the replacement mapping.
 
-You can scroll on the "A" texture by moving your mouse wheel over the "A" image.  When doing so, you will notice the bottom right zoom status increase.  If you ever want to reset to the default zoom, hit "Reset":
+You can zoom in or out on the "A" texture by moving your mouse wheel over the "A" image.  When doing so, you will notice the bottom right zoom status change.  If you ever want to reset to the default zoom, hit "Reset":
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/zoom_window.PNG" alt="The zoom status area in t he bottom right" />
 
