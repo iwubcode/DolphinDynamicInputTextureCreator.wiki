@@ -2,6 +2,10 @@ This is a tutorial meant to help teach you how to use the tool to create a [Dyna
 
 The steps below will likely be complicated at first.  But after using the program a few times, you should be able to create a pack in a minute or two!
 
+## Getting Started
+
+To start, download the latest tool from the [releases page](https://github.com/iwubcode/DolphinDynamicInputTextureCreator/releases).  Extract the zip to a directory of your choosing.
+
 ## Introduction
 
 In this tutorial, we will go about creating a small dynamic input texture pack for the homebrew game [BoltThrower](http://wiibrew.org/wiki/BoltThrower).  The controller screen looks like this before any changes:
