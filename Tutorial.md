@@ -55,7 +55,7 @@ You will then be prompted to enter the emulation device name.  This is defined i
 
 Since the texture is targeting the player 1's Wiimote.  We choose **Wiimote1**.
 
-After defining your emulated device.  It is time to define the keys you wish to map.  Click on the ``Add Emulated Key`` button:
+After defining your emulated device.  It is time to define the keys you wish to map.  Keys are anything from Wiimote buttons (A, B, -, etc), a Wiimote extension buttons (ex: classic controller or Nunchuk), to the Gamecube controller.  Click on the ``Add Emulated Key`` button:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/add_emulated_key.PNG" alt="The emulated key add button" />
 
