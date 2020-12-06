@@ -85,7 +85,7 @@ You can zoom in or out on the "A" texture by moving your mouse wheel over the "A
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/zoom_window.PNG" alt="The zoom status area in t he bottom right" />
 
-After zooming in to the "A" texture, go ahead and place a region manually by left clicking in the image and dragging your mouse around.  Notice a rectangle appears with an overlay of the device/key you have chosen:
+After zooming in to the "A" texture, go ahead and place a region manually by left clicking in the image and dragging your mouse around.  At the time of this writing, dragging must be performed left to right.  Notice a rectangle appears with an overlay of the device/key you have chosen:
 
 <img src="https://github.com/iwubcode/DolphinDynamicInputTextureCreator/wiki/images/tutorial/a_region_1.PNG" alt="Your first region rectangle!" />
 
